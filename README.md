@@ -1,8 +1,13 @@
-# SpaceCorps // GrowthHack 🚀
+# GrowthHack: AI agent dashboard for open-source growth
 
-> Autonomous Growth Cockpit for **Ivy-Tendril** powered by local **Antigravity (`agy`)** agents, built with **Rust (`axum`)** and **Vite+ (`vp`)**.
+![Rust and Axum](https://img.shields.io/badge/backend-Rust%20%2B%20Axum-orange)
+![React 19 and Vite+](https://img.shields.io/badge/frontend-React%2019%20%2B%20Vite%2B-646CFF)
 
-`SpaceCorps/GrowthHack` is an engineering-grade growth hacking platform designed to scale [Ivy-Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) from ~175 to 100,000 GitHub stars through real developer adoption, automated 10x technical publishing, multi-directory submission blitzes, and real-time trend hijacking.
+**GrowthHack is a local dashboard for growing an open-source project with AI agents.** It drafts articles, tracks directory listings and trends, and runs local **Antigravity (`agy`)** agents with live output. The backend is **Rust (`axum`)**, the frontend **React on Vite+ (`vp`)**.
+
+[Architecture](#architecture-overview) · [Growth issues](#the-10-direct-action-growth-issues) · [Getting started](#getting-started) · [License](#license)
+
+It is built to help grow [Ivy-Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) from ~175 to 100,000 GitHub stars through developer adoption, technical articles, directory listings and timely posts on developer trends.
 
 ---
 
@@ -10,7 +15,7 @@
 
 ```
 SpaceCorps/GrowthHack/
-├── backend/                    # High-performance Rust Backend (Axum + Tokio)
+├── backend/                    # Rust backend (Axum + Tokio)
 │   ├── src/
 │   │   ├── main.rs             # Axum server entry point (Port 4200)
 │   │   ├── config.rs           # Autodetects local agy.exe & environment
@@ -18,7 +23,7 @@ SpaceCorps/GrowthHack/
 │   │   ├── agent/              # Local Antigravity CLI runner & SSE stream broadcaster
 │   │   └── api/                # REST API endpoints
 │   └── Cargo.toml
-├── frontend/                   # Modern Cockpit Frontend (Vite+ / vp, React 19, Tailwind)
+├── frontend/                   # Dashboard frontend (Vite+ / vp, React 19, Tailwind)
 │   ├── src/
 │   │   ├── views/              # IssuesHub, ArticleEngine, TrendRadar, ListingBlitz, AgentConsole
 │   │   ├── components/         # Navigation, LiveTerminal, ArticleModal
